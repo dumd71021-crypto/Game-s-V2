@@ -1,0 +1,150 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://month-county-permission-jamie.trycloudflare.com/
+Subject: Game
+Date: Fri, 29 May 2026 22:28:30 +0800
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--dzQu36Nez5QdS2ij7oUmxbxhXPuMD0uwskIS9gFtKL----"
+
+
+------MultipartBoundary--dzQu36Nez5QdS2ij7oUmxbxhXPuMD0uwskIS9gFtKL----
+Content-Type: text/html
+Content-ID: <frame-C83F2C4CFFE279EADDE878E8347984E6@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://month-county-permission-jamie.trycloudflare.com/
+
+<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-518f5a0d-45b8-4233-a472-01c00fc7fe53@mhtml.blink" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Game</title>
+  
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header">
+    <h1>Game/s</h1>
+    <p>Hello Game/s</p>
+  </div>
+
+  <!-- Navigation -->
+  <div id="nav">
+    <button> Home</button>
+    <button> Games</button>
+    <button> About</button>
+  </div>
+
+  <!-- Home Section -->
+  <div id="home" class="section active">
+    <h2>Hello and welcome!</h2>
+    <p>This is an test website that is still underdevelopment and it currently only has one game</p>
+    <p>Click Game/s to start playing!</p>
+    <button class="playBtn">
+       Go To Games
+    </button>
+  </div>
+
+  <!-- Games Section -->
+  <div id="games" class="section">
+    <h2> My Game/s</h2>
+
+    <!-- Game Card -->
+    <div class="gameCard">
+      <h3>Snake</h3>
+      <p>A game about snake eating apples just your below average snake game</p>
+      <button class="playBtn">
+        ▶ Play Now
+      </button>
+    </div>
+
+    <!-- Game Container -->
+    <div id="gameContainer">
+      <button class="closeBtn">
+        ◀ Return to Games	
+      </button>
+      <iframe id="gameFrame" src="cid:frame-4637CB152847D5C5A7A4A4141A927040@mhtml.blink" allowfullscreen=""></iframe>
+    </div>
+
+  </div>
+
+  <!-- About Section -->
+  <div id="about" class="section">
+    <h2> About Me</h2>
+    <p>Hey! I'm a beginner game developer who relies on A.I and I don't know what the heck is going on.</p>
+    <p>I built this website using HTML, CSS and JavaScript! (The A.I built this not me)</p>
+  </div>
+
+  <!-- Footer -->
+  <div id="footer">
+    <p>All rights reserved ©</p>
+  </div>
+
+  
+
+
+	
+</body></html>
+------MultipartBoundary--dzQu36Nez5QdS2ij7oUmxbxhXPuMD0uwskIS9gFtKL----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-518f5a0d-45b8-4233-a472-01c00fc7fe53@mhtml.blink
+
+@charset "utf-8";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; }
+
+body { background: rgb(15, 15, 26); color: white; font-family: Arial, sans-serif; text-align: center; max-width: 100%; overflow-x: hidden; }
+
+#header { background: linear-gradient(135deg, rgb(26, 26, 46), rgb(22, 33, 62)); padding: 40px 20px; border-bottom: 3px solid rgb(233, 69, 96); }
+
+#header h1 { font-size: 48px; color: rgb(233, 69, 96); letter-spacing: 4px; text-shadow: rgb(233, 69, 96) 0px 0px 20px; }
+
+#header p { font-size: 18px; color: rgb(170, 170, 170); margin-top: 10px; }
+
+#nav { background: rgb(22, 33, 62); padding: 15px; display: flex; justify-content: center; gap: 20px; }
+
+#nav button { background: transparent; color: white; border: 2px solid rgb(233, 69, 96); padding: 8px 20px; border-radius: 20px; font-size: 16px; cursor: pointer; transition: 0.3s; }
+
+#nav button:hover { background: rgb(233, 69, 96); }
+
+.section { display: none; padding: 40px 20px; min-height: 400px; }
+
+.section.active { display: block; }
+
+.section h2 { font-size: 32px; color: rgb(233, 69, 96); margin-bottom: 20px; }
+
+.section p { font-size: 18px; color: rgb(170, 170, 170); margin-bottom: 20px; }
+
+.gameCard { background: rgb(26, 26, 46); border: 2px solid rgb(233, 69, 96); border-radius: 15px; padding: 30px; max-width: 400px; margin: 20px auto; transition: 0.3s; }
+
+.gameCard:hover { transform: scale(1.03); box-shadow: rgb(233, 69, 96) 0px 0px 20px; }
+
+.gameCard h3 { font-size: 24px; color: white; margin-bottom: 10px; }
+
+.gameCard p { font-size: 16px; color: rgb(170, 170, 170); margin-bottom: 15px; }
+
+.playBtn { background: rgb(233, 69, 96); color: white; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; padding: 12px 30px; font-size: 18px; border-radius: 25px; cursor: pointer; transition: 0.3s; }
+
+.playBtn:hover { background: rgb(199, 54, 82); transform: scale(1.05); }
+
+#gameContainer { display: none; padding: 20px; }
+
+#gameContainer iframe { width: 100%; height: 100vh; border-radius: 15px; border: 2px solid rgb(233, 69, 96); }
+
+.closeBtn { background: transparent; color: rgb(0, 255, 136); border: 2px solid rgb(0, 255, 136); padding: 10px 25px; font-size: 16px; border-radius: 20px; cursor: pointer; margin-bottom: 15px; transition: 0.3s; }
+
+.closeBtn:hover { background: rgb(0, 255, 136); color: rgb(26, 26, 46); }
+
+#footer { background: rgb(22, 33, 62); padding: 20px; color: rgb(170, 170, 170); font-size: 14px; border-top: 2px solid rgb(233, 69, 96); margin-top: 40px; }
+
+#gameFrame:-webkit-full-screen { width: 100%; height: 100%; }
+
+#gameFrame:fullscreen { width: 100%; height: 100%; }
+------MultipartBoundary--dzQu36Nez5QdS2ij7oUmxbxhXPuMD0uwskIS9gFtKL----
+Content-Type: text/html
+Content-ID: <frame-4637CB152847D5C5A7A4A4141A927040@mhtml.blink>
+Content-Transfer-Encoding: binary
+
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body></body></html>
+------MultipartBoundary--dzQu36Nez5QdS2ij7oUmxbxhXPuMD0uwskIS9gFtKL------
